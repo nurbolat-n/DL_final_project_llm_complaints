@@ -1,0 +1,277 @@
+id,text,language,product,problem_type,customer_request,source,is_synthetic
+real_001,Чиккендері күйіп кеткен өте нашар,kk,food,general_complaint,other,KazSAndRA,False
+real_002,Дұрыс көрсетпейді. Алуға кеңес бермеймін.,kk,other,defect,other,KazSAndRA,False
+real_003,"Кішкентай заряды тез отырады, қызып кете береді. Үстініне 50 60 қосып, басқасын алу керек еді.",kk,other,defect,other,KazSAndRA,False
+real_004,Ұнамады. Онша суытпайды,kk,other,general_complaint,other,KazSAndRA,False
+real_005,Маған ұнамады бәрі қымбат азық түлік орталық базар арзан,kk,food,general_complaint,other,KazSAndRA,False
+real_006,"Тез толып қалады. 12 сағатқа жетеді деген өтірік 2,3 сағ соң ауыстыруға тура келеді. Бағасы сапасына сай емес. Тым қымбат. Отандық өнімді алайын десең осындай жапондық бағалардан кем түспейді. Ал сапалары бұдан бетер(((",kk,other,wrong_item,other,KazSAndRA,False
+real_007,"Сапасы жақсы, бірақ әр түрлі салмақты көрсетеді. Ақшасына тұрмайды.",kk,other,defect,other,KazSAndRA,False
+real_008,"Үлкен өтініш! Ылғи да пластикалық боксқа салып беретіні маған мүлдем ұнамайды. Біріншіден ол салмақ, екіншіден салмақ деген баға!",kk,other,general_complaint,other,KazSAndRA,False
+real_009,Әр өлшеген сайын әртүрлі көрсетеді ғой.,kk,other,defect,other,KazSAndRA,False
+real_010,Мүлдем ұнамады. Сапасы нашар.,kk,other,general_complaint,other,KazSAndRA,False
+real_011,Ойыншык онша балаға қызық емес. Алуға кеңес бермеймін.,kk,other,general_complaint,other,KazSAndRA,False
+real_012,"Жеңіл.Онша қоқысты сормайды. Тез толып калады. Әрбір қолданған сайын ішін жуып кептіріп коймасан, мүлдем сормай қалады. Басында қылшағы жоқ.Алғаныма өкініп қалдым.",kk,home_appliances,defect,other,KazSAndRA,False
+real_013,"Сок жақсы шығарады, ықшам, әдемі.Ішінде тас жүргендей қатты дырылдайды.",kk,home_appliances,general_complaint,other,KazSAndRA,False
+real_014,"Вообще пайдасы жоқ.Алып қажет емес, өкініп қалдым. Новый күйде тұр пайдаға асқан жоқ.",kk,other,general_complaint,other,KazSAndRA,False
+real_015,Сапасы ужас жазуды кетірмейді. Общем ожидание реальность болды.,mixed,other,general_complaint,other,KazSAndRA,False
+real_016,Сапасыз. Тапсырыс менің ойымдағыдай емес.,kk,other,general_complaint,other,KazSAndRA,False
+real_017,Жеңіл киімдерге.Ауыр киім ілуге болмайды.,kk,other,general_complaint,other,KazSAndRA,False
+real_018,Оте узак дайындайды тагамдарды,kk,food,late,other,KazSAndRA,False
+real_019,"Бәрі қымбат, жеміс жидектерді солып қалған, мүлде ұнамады, картамен іздеп барып едім,",kk,food,defect,other,KazSAndRA,False
+real_020,Басында бәрі өте жақсы жұмыс жасады.Қазір шаңсорғыш өшірулі тұрса да дрылдаған дыбыс шығады.,kk,home_appliances,defect,other,KazSAndRA,False
+real_021,Алдыңғы дөңелектері жүрмейді. Суреттегідей зат.,kk,other,defect,other,KazSAndRA,False
+real_022,"Шаңды жақсы тастады, жеңіл.Аккумулятор тез отырады, 10 минут ғана жарайды.",kk,home_appliances,general_complaint,other,KazSAndRA,False
+real_023,"Ұнаған жоқ, аллергия шықты.",kk,other,general_complaint,other,KazSAndRA,False
+real_024,"Сапасы төмен. Бағасына сай, әзірше теуіп жүр.",kk,other,general_complaint,other,KazSAndRA,False
+real_025,Астындағы шкафтары дұрыс келмейді. Әрең ашылып жабылады. Сапасы орташа.,kk,furniture,defect,other,KazSAndRA,False
+real_026,Шолақ дамбалдар өте нашар. Сатып алуға кеңес бермеймін. Жөргек алғанда жақсы еді. Шолақ дамбалдар мүлдем сіңірмейді. Шылқылдап су болып тұрады. Ақшасына тұрмайды.,kk,other,general_complaint,other,KazSAndRA,False
+real_027,Иықты қажап тастайды.,kk,other,general_complaint,other,KazSAndRA,False
+real_028,"Бармандар мына кафеге, обслуживание мулдем жок. Уят осындай касипкерлер барына",kk,food,general_complaint,other,KazSAndRA,False
+real_029,"Күріш құрт, ұсақ тарақандар бар.",kk,food,defect,other,KazSAndRA,False
+real_030,"Үлкен, ыңғайлы құты.Құрғақ бетті одан сайын құрғатып жiбердi.",kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_031,Сумканың өзі жақсы.Лак кеуіп қалған.Деньги на ветер.,mixed,other,defect,other,KazSAndRA,False
+real_032,"Суреті анық.Материалы ұнаған жоқ, жабыса береді, үстінде кішкентай бөпе қозғалу қиын.",kk,other,general_complaint,other,KazSAndRA,False
+real_033,"Маған ұнамады, себебі кесіп жатқан кезде оңға немесе солға бұрылып кетеді.",kk,other,general_complaint,other,KazSAndRA,False
+real_034,Заказ бергенимизге 2 сагат болды али акемеди.доставшик грубый богауыз соз аитып машинадан туспи отырды.заказымызды каита акетип.не акшамызды не тамагымызды бермеди.алаяктар.,mixed,food,late,other,KazSAndRA,False
+real_035,Бұрын жақсы еді.Айран сияқты қою. Ішуге жарамсыз.,kk,food,general_complaint,other,KazSAndRA,False
+real_036,"Ыңғайлы, кішкентай.Батерейкасы тез бітіп қалады.",kk,other,general_complaint,other,KazSAndRA,False
+real_037,"Көзім қышыды үш күн жаққаннан соң.Тауар уақытынан бұрын тез келді, рахмет. Нәтижесін енді көреміз.",kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_038,Кафеде бағалары қымбат вапще,kk,food,general_complaint,other,KazSAndRA,False
+real_039,"Өшпейді розеткадан, суырласын, алмай қойыңдар.",kk,other,defect,other,KazSAndRA,False
+real_040,"Сапасы нашарлау екен, бір сағат өтпей бетінде сызықтар пайда болды, көңілімнен шықпады.",kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_041,Модем жұмыс жасамай қалды.,kk,electronics,defect,other,KazSAndRA,False
+real_042,Ешқандайдай өзгеріс болған жоқ.,kk,other,general_complaint,other,KazSAndRA,False
+real_043,Нашар чайник екен. Тұмсығы еріп түсіп қалды. Металыда нашар.,kk,home_appliances,defect,other,KazSAndRA,False
+real_044,"Алты ай жұмыс жасады, бұзылып қалды.",kk,other,defect,other,KazSAndRA,False
+real_045,Сапасы әлсіз.Маған ұнаған жоқ. Бекерге алған екенмін.,kk,other,general_complaint,other,KazSAndRA,False
+real_046,Сбережениигі филиал плов жедім өте дәмсіз. Екен майлы құсқым келді,kk,food,general_complaint,other,KazSAndRA,False
+real_047,Кызмет корсету жаксы емес уже бырыншы рет емес не быр заказды умытып кетет не лапшамы аз болад,kk,food,defect,other,KazSAndRA,False
+real_048,"Дизайн әдемі.Өте нашар жұмыс жасайды екен, ұнамады",kk,other,general_complaint,other,KazSAndRA,False
+real_049,"Ешнарсеси унамады.Заказ бергеним баска,Келген ноутбук баска боп шыкты.Еще биреудин колданган ноутбуки.Ыстык кунде барып озим ауыстырып келдим.Жауапкершилик болу керек кой.",kk,electronics,wrong_item,other,KazSAndRA,False
+real_050,"Анау айтқандай айырмашылық көрмедім. Болады енді, арзанның аты арзан.",kk,other,general_complaint,other,KazSAndRA,False
+real_051,"Асхана өте қымбат, самсаның ішіне сырдың орнына ауа толтырылған. Студенттерге арзан асхана болуы керек",kk,food,defect,other,KazSAndRA,False
+real_052,Ұнамады. Сапасы төмен. Бағасына тұрмайды.,kk,other,general_complaint,other,KazSAndRA,False
+real_053,Өте нашар. Мүлдем жылымайды.,kk,other,defect,other,KazSAndRA,False
+real_054,09.03.2023 первыйдан таракан шықты раздачага аитсак ешкімге аитпаңыздар деп жатыр будан былай тамақты байқап ішіңіздер,kk,food,defect,other,KazSAndRA,False
+real_055,"Мұзда мүлдем ұстамайды, былай жаман емес",kk,other,general_complaint,other,KazSAndRA,False
+real_056,"Өте жұқа тігілген, Приораға бармайт, өлшемі үлкен.",kk,other,general_complaint,other,KazSAndRA,False
+real_057,"Ұнамады. Атына заты сай емес, қараңғыда түкте көрінбейді.",kk,other,general_complaint,other,KazSAndRA,False
+real_058,"Пластик слабый, дөңгелектері түсіп қалды, пластигі тез сынып кетеді. Балама алып бердім, 5 күн ойнады, сынып қалды. Батарейка слабый, өте әлсіз,10 минут ойнайды, отырып қалады.",mixed,other,defect,other,KazSAndRA,False
+real_059,"Шаңсорғыш мен күткендей емес, щеткасы селкілдеп тұр, кокысты түгел тартпайды, кері қайтарып, басқа моделін алғым келеді.",kk,home_appliances,defect,replacement,KazSAndRA,False
+real_060,"Коляска жеңіл далаға шығуға бірақ. Өте нәзік екен.Бамбуковая летняя подкладка, мягкая подкладка для сиденья болмады ішінде.Тез жеткізілді бір күн бұрын. Рақмет Каспийге!",mixed,other,defect,other,KazSAndRA,False
+real_061,"Маған ұнамады, интернет дұрыс ұстамайды, зарядкасы тез таусылады.",kk,other,general_complaint,other,KazSAndRA,False
+real_062,Газды жағатын ручкасы жоқ,kk,home_appliances,defect,other,KazSAndRA,False
+real_063,"Ұнамады, көзді ауыртып жібереді.",kk,other,general_complaint,other,KazSAndRA,False
+real_064,"Жақсы, бiрақ iлгiшi жоқ екен.",kk,other,defect,other,KazSAndRA,False
+real_065,"Сапасы өте төмен, келгенде ішінде нұсқауы болмады, таққанда жиналып қалады.Тез келді.",kk,other,defect,other,KazSAndRA,False
+real_066,"Таразының тілі лақпа екен.аразының сапасы төменнен де төмен, көңілімнен шықпады, бір минута салмағымды тоқсан түрлі көрсетті, алғаныма өкінем, сатып алуға кеңес бермеймін.",kk,other,defect,other,KazSAndRA,False
+real_067,Тез жанып кетті. 4 ай ғана қолдандық. Сосын істемей қалды.,kk,other,defect,other,KazSAndRA,False
+real_068,"Картридж табылмайды, алмаңыздар, сапасы нашар.",kk,other,general_complaint,other,KazSAndRA,False
+real_069,Нашар екен сапасы.Менің ойымдағыдай шықпады.,kk,other,general_complaint,other,KazSAndRA,False
+real_070,"Ашқанда екі жерден майысқан болды, жарайды дедік, құрастырайын деп ашып жатқанда қатайтқан жерлері шығып бір жағы салбырап тұрды, оны қайтадан қатайтуға жиһаз жарамай басқа жерден тесіп қатайттық.",kk,furniture,defect,other,KazSAndRA,False
+real_071,"Жабыстырғаныма 1 сағат өтпей, мына кішкентай қолдар жұлып тастады. 10 шт алған болатынмын.",kk,other,general_complaint,other,KazSAndRA,False
+real_072,Манты пісіретіні сынып қалған.,kk,home_appliances,defect,other,KazSAndRA,False
+real_073,Ең бастысы балаға арналған.Жалпы қатты ұнаған жоқ. Тез батареясы тез өледі.,kk,other,general_complaint,other,KazSAndRA,False
+real_074,"Тоңзатқыш жақсы, бірақ өте кішкентай екен, ойымнан шықпады, бағасы болса қымбаттау.",kk,home_appliances,general_complaint,other,KazSAndRA,False
+real_075,"Граммы жетпейді.Маған ұнамады, сол үшін сырғаны отказ жасадым, қаңылтыр сияқты.",kk,other,wrong_item,other,KazSAndRA,False
+real_076,"Өте нашар, жәй тартады. Мүлдем ұнамады.",kk,other,general_complaint,other,KazSAndRA,False
+real_077,"Ойыншықты алудың кажеті жоқ. Себебі ойыншықты жинау мумкін емес тусініксіз, жатыр босқа. Көңілден шықпады.",kk,other,general_complaint,other,KazSAndRA,False
+real_078,"Ерлерге үйлеспейді. Неге бәріне арналған деп көрсетеді, түсінбеймін. Ерлер жиіркенетін иіс.",kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_079,"Мүлдем ұнамады. Жылдамдығы аз, кішкентай болғандықтан қозғалтқыш күші жетпейді. Қайтару жасадым.",kk,other,general_complaint,other,KazSAndRA,False
+real_080,Жеңіл дәнекерлеу көтереалмады!Өшіпқалабереді.,kk,other,defect,other,KazSAndRA,False
+real_081,"Кимчитиге ұнамады, дәмдеуіштері өте көп. Қосымша күріштің өзі суық, қатты. Орналасқан жері жақсы, бірақ іші онша емес.",kk,food,general_complaint,other,KazSAndRA,False
+real_082,"Мен 2кг ақша төлегем, Магнум 934 салып әкелген.",kk,food,defect,other,KazSAndRA,False
+real_083,Тушь ағады екен. Панда болып жүресің.,kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_084,Бір қолданғаннан өртеніп кетті.Нашар. Алмаңыздар.,kk,other,defect,other,KazSAndRA,False
+real_085,"Дұрыстап жуа алмайды екен, іздері кір бәрі қалды",kk,other,general_complaint,other,KazSAndRA,False
+real_086,"Тұтқасында джойстик жоқ, қосу/өшіру ыңғайсыз. Менің ойымша 30 000-ға ең лайықтысы осы шаңсорғыш болды. Орташа.",kk,home_appliances,general_complaint,other,KazSAndRA,False
+real_087,"Жақсы мұздатады, орын аз болса асүйде керемет.Асүйде жататын болсаңыздар мұздатқыштың дауысы бар, дызылдап! Ішіне мұз қатады!Ойыншық сияқты, балаларға арналған сияқты!) Мен оқымай алдым. Негізі барлығы түсінікті жазылған. Каспиге рахмет!",kk,home_appliances,general_complaint,other,KazSAndRA,False
+real_088,Бокейханада Z-1 залында кеше официант қыздар өте дөрекі болды отбасымызбен барған едік отырмай шығып кеттік,kk,food,general_complaint,other,KazSAndRA,False
+real_089,"5 күн болды қолданып жүрмін, бірақ иіс ұзақ тұрмайды. Комментарий оқып нормально деп ойлап едім, қайран ақшам, бұндайды 2-3 мыңға базардан алғаным жақсы.",kk,cosmetics,general_complaint,other,KazSAndRA,False
+real_090,Три раза использовала и оторвались крепления в защелке. Это нормально вообще? Не рекомендую к покупке!!!,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_091,"Значок криво приклеен , пластмасса дешевая",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_092,"Заказывала одно, пришло совсем другое, да еще и год не тот",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_093,"Здравствуйте,часы своих денег не стоят,то слишком быстро идут то ещё что-то Ремешок постоянно открывается Часы сами по себе останавливаются и перестают идти и такое не один раз в день Это может произойти раз 10 за день Часы меня не устраивают,не советую покупать их",ru,electronics,defect,other,Wildberries reviews (Kaggle),False
+real_094,"Зафиксировать не возможно,шипы с отверстиями не совпадают!Обещали 2 шт в подарок,было ровно 10 ,никаких подарков!",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_095,Прислали ни ту кружку!,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_096,"Очень маломерят, на пару размеров",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_097,Не похож запах и нестойкий,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_098,"Огорчена магазином, приехал использованный гель лак, баночка пустая и все грязное",ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_099,Обычное масло эффекта 0,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_100,"Состояние оставляет желать лучшего. Весь грязный, ободранный, будто уже использовали до этого. Надеюсь это не так. Цвет конечно красивый.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_101,"Добрый день! Почему-то неоднородная консистенция. Перемешали, жидкость отслоилась. Выписывали крем с других сайтов, такого не было.",ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_102,Защитная пленка была наполовину оторвана и четверть меда вытекла,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_103,"Данными духами именно Шейк пользуюсь уже на протяжении 2-3 лет, обожаю данную туалетную воду, решила заказать здесь, о чем очень пожалела ( После того как забрала данную воду, холостые пшики были, прыснула - запах вроде тот, обрадовалась, но начав пользоваться очень расстроилась, это просто что то с чем то, во 1-х, в момент нанесения очень пахнет спиртом ( никогда такого не было), стойкости абсолютно никакой, буквально через полчаса практически не пахнет, шлейф был всегда шикарный, через полдня люди спрашивали что у меня за духи такие, тут даже непосредственно после нанесения шлейфа нет никакого, нет так же характерной для Шейк маслянистости, полное разочарование, жаль потраченных денег (((",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_104,"Очень разочаровала форма. Пришла с браком ,замок отваливается. Жаль что продавец не дорожит своей репутацией. Не рекомендую к покупке!!!!!!!",ru,clothing,defect,other,Wildberries reviews (Kaggle),False
+real_105,"Очень плохо сохнет, воняет, капец крч",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_106,Запах не зашёл.на любителя.испортил вечер.расстроена(,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_107,"Очень толстое, не удобно сжимаешь пальцы - больно, даже натирает между пальцами. А так красивое. Но и мне большое оказалось, хотя размер свой заказывала.",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_108,"Пижама после 5 стирок, шортики пошли в мелкую дырку, почти вся поверхность. Футболка норм, шорты пришлость выкинуть (",ru,clothing,defect,other,Wildberries reviews (Kaggle),False
+real_109,"Лонгслив не белый, он грязно-белый! или мне действительно пришел грязный, т.к. нижняя часть лонгслива заметно серее верхней. Очень обтягивает.",ru,clothing,wrong_item,other,Wildberries reviews (Kaggle),False
+real_110,"Подарил жене рюкзак,походила меньше,чем две недели, бережно носился,а по итогу уже потертость, деньги не маленькие, две звезды только за внешний вид,расстроены.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_111,"банка пришла вскрытая и неполная, на вкус мед как будто забродил =(",ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_112,"Все пакеты оказались бракованные,сбоку вода вся вытекла((((конечно и цена небольшая,но неприятно(((",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_113,"Сделайте что нибудь с упаковкой, ее практически нет! Всё мятое и подранное, отказ",ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_114,Пустой предтреник не советую!,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_115,"Кроме боли желудка,ничего не изменилось.Пустышка",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_116,"В ленте не 5 метров, зачем обманывать?",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_117,"Тоненькая раскраска без водного фломастера, за такую сумму - это конечно слишком…. Красится и остаётся на руках у ребёнка. Даже фикс прайс превзошёл продавца в качестве раскрасок и наличии фотомастера, единственный плюс то, что ребёнок радуется любимым героям",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_118,"Положили не ту пластину, буду делать возврат!!! Меня вообще не устроила та пластина что положили!!!",ru,other,wrong_item,refund,Wildberries reviews (Kaggle),False
+real_119,"Коробка маленькая, ворс весь помялся.Отказ",ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_120,Размер не соответствует заявленному. При первой накачке уже видны дефекты. Не советую. Возврат однозначно,ru,other,wrong_item,refund,Wildberries reviews (Kaggle),False
+real_121,"Краски некачественные, не работает распылитель, купила 6 штук и все такие, очень расстроена ((",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_122,"Обычный кукурузный крахмал, который в магазине стоит 200 руб. за 1 кг, только по цене в три раза выше.",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_123,"Задумка хорошая, но насос сломался быстро. Не стоит своих денег.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_124,"Качество не плохое, но размер заказывала 240х260, а пришёл 200х240. Упакован хорошо.",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_125,"Мне с формой не повезло((( в процессе эксплуатации она начала подтекать. Швы не герметичны, увы. А покрытие хорошее, выпечка вынималась легко.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_126,"Такая гадость!Знала бы -не купила! Присутствует какой- то толи металлический,либо бензинный привкус,(причем не только я его почувствовала,но и подруга,когда попробовала!) Как будто этот крем/мед везли под выхлопной трубой автомашины.. и он впитал тот запах, медом даже и не чувствуется.А присутствие в нем кедровых орешков до слез мало! Их надо искать с лупой,да и те маленькие кусочки,а не целые орешки,как я думала! Вообщем-выброшенные деньги, есть такое точно нехочется,может в крайняк в выпечку использую...Как не стыдно производителям такое продавать!!!?",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_127,"Запаха почти нет, соответственнл эффекта тоже не увидела. Как масло для массажа прекрасно. Легко впитывается",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_128,"Тонкие, рвутся, текут, бесполезные",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_129,"Для моих осветлённых кудрявых волос не подошёл шампунь, очень сильно сушит кожу головы и волосы. Промывает до скрипа. Маска с трудом справляется с распутыванием колтуна, который образуется после шампуня. После высыхания волосы безжизненные и сухие.",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_130,"Болтается, плотно не прилегает",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_131,"Батарейка меньше на пару миллиметров, покупала для пульта от ворот. Соответственно выброшенные деньги. Не советую",ru,electronics,wrong_item,other,Wildberries reviews (Kaggle),False
+real_132,"Очень плохой кофе. Ни вкуса, ни запаха ни меда, ни даже кофе. Разве только на работе в кружке кипятком заливать.",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_133,Привезли камеру меньше по размеру,ru,electronics,wrong_item,other,Wildberries reviews (Kaggle),False
+real_134,"Крышка вскрыта , фольга оторвана!!! Нет слов",ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_135,"Граждане, ну это вообще не мёд. Просто белая сладкая масса. Вкус мёда отсутствует. Брала второй раз, в прошлый раз был мёд реально, в этот нет.",ru,food,wrong_item,other,Wildberries reviews (Kaggle),False
+real_136,"Задумка хорошая, но пришла с разбитой колбой! Думаю, из-за небрежности упаковки в том числе.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_137,"Не соответствует фото, специально искал как на фото, по факту как и у многих просто прорезь для ушка брелка.",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_138,Деньги на ветер. Выпила всю банку в ожидании чуда. Нет помощи ни волосам ни ногтям. Ногти еще сильнее начали слоиться. Не верьте хорошим отзывам,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_139,"Сама активируется, даже если к ней не прикасаться.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_140,"Пришло не то, что заказывала.",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_141,"Цвет был черный,смылся за неделю,волосы стали каштанового цвета и как будто не живые,тусклые .",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_142,Синтетическая ткань (,ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_143,Мед отвратительный... весь расслоился.. просто непонятная жижа..пахнет брагой,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_144,Пришла помятая . Отказ,ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_145,Потекшая упаковка. Отказ,ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_146,Половина пакетов течет,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_147,"Не знаю , какой мед, потому что сплошной сахар , мёд даже не двигается при переворачивании банки , видимо, прошлогодний , не советую",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_148,"Доставка 10 дней, отказ, в связи с покупкой у другого поставщика",ru,other,late,refund,Wildberries reviews (Kaggle),False
+real_149,"Мало того что очень долго шёл, 2 недели так ещё и растрепанная кисть",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_150,"Кружка хорошая. Но, мне пришла с браком. И на каком основании с меня сняли 100 руб?? Прошу вернуть деньги. Или буду обращаться в другие службы. Естественно оценку за списание снимаю",ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_151,Не понравился товар. Все заглушки выпадают. Куст не держат,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_152,В теплице оборвался весь ряд с огурцами. Поднять не удалось. Рвется вся. Фигня полная.,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_153,Дешевая синтетика. Никого отношения к спортивной одежде не имеет.,ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_154,Под френч слишком широкие и не получается сделать стемпинг🥲 все стороны перепробовала - неудобный. Узоры печатаются нормально.,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_155,"Выглядит стильно, но на деле очень маленькие детали не отпечатываются, работать с данной пластиной невозможно. Лак забивается и очистить даже свежий лак нереально.",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_156,"2 звёзды тольза то что они есть и стоят, пока стоят, только приклеил. Форма по двери не совпадает и &#34;не хорошая&#34; накладка на пластик где крепится зеркало, зазор и не малый. Не рекомендую, хотя если не эстет, то можно.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_157,Лезвие погнулось после нескольких использований. Товар подделка. Предыдущая овощечистка этого производителя прослужила 10 лет,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_158,Как половая тряпка. Безформенная ерунду. Не рекомендую к покупке (((,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_159,"Абсолютно не выполняет свою функцию, не рекомендую",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_160,"Вяжет во рту, безвкусная...",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_161,"Пришла помятая форма, как будто ей в футбол играли. Ужас",ru,clothing,defect,other,Wildberries reviews (Kaggle),False
+real_162,Пришла просто вся мятая,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_163,"Очень тонкая, дешевенькие пуговки, не стоит таких денег совсем...",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_164,"Ничего не отчищает, обычная губка",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_165,Оплатила товар 30 декабря. Сегодня 12 января. От продавца ни ответа не привета. Ни товара ни денег. Некрасиво так делать. Не рекомендую.,ru,other,late,other,Wildberries reviews (Kaggle),False
+real_166,"Не осталась довольна качеством печати , делала как надо под верным углом , переносится через раз и вообще ни под одни ногти не подошёл шаблон . О покупке жалею . Научилась рисовать от руки , это единственный плюс , за это две заезды за собственные старания и смекалку . Остальные рисунки в душу не запали … вензеля вообще вызывают личную неприязнь какую то 😂 Девочки и мальчики рисуйте сами от руки , эффект в разы лучше будет и деньги сэкономите .",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_167,На фото дама в длинном халате а пришел товар не соответствующий фото-по колено,ru,clothing,wrong_item,other,Wildberries reviews (Kaggle),False
+real_168,Фото смотри что присылаешь. Судя по отзывам один и тот же впариваете 3 пиновый. Нужен 4 пин.,ru,electronics,wrong_item,other,Wildberries reviews (Kaggle),False
+real_169,"Пришёл в помятой коробке, запах терпимый, точки не убирает, только поверхностно, деньги на ветер",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_170,Ткань не соответствует описанию,ru,clothing,wrong_item,other,Wildberries reviews (Kaggle),False
+real_171,"Здравствуйте, к сожалению, я не смогла приехать сама за товаром и посылку получила мама, и надо было такому случиться, вместо этой гель краски прислали топ, очень досадно.",ru,cosmetics,wrong_item,other,Wildberries reviews (Kaggle),False
+real_172,"Через 2 месяца просто перестал работать. Свет горит, вода не бежит. Wildberries в возврате отказал, написав в комментариях, что я имею право «обратиться в ближайший авторизованный сервисный центр производителя для проведения диагностики». Так что слова о полугодовой гарантии - фигня полная. Куда я должна бежать, кому что доказывать - мне непонятно. Я купила товар, он перестал работать - по моей логике, я могу сдать его обратно. Но не по логике магазина. Не рекомендую. Фонтан прикольный, пока не сломается.",ru,home_appliances,defect,refund,Wildberries reviews (Kaggle),False
+real_173,"Очень плохое качетсво письма, причем пишет не всех типах бумаги",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_174,Ну скажите почему у она вскрытая? Что за фигня?защитная плёнка была частичная отодрата. Попробовали и прикрыли. Получается она не пригодна для еды. После вскрытия она должна храниться в холодильнике. Не известно когда она была раскрыта и сколько времени она так пробыла. В общем не рекомендую из-за этого и сама больше не куплю. Так и отравиться можно,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_175,"Задавая вопрос о товаре я спросила реальных размерах. Мне было объявлено 23×25×12, высота, длина, ширина, не соответствует, обман, этих денег не стоит",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_176,"Цвет соответствует,заказывала размер L,оказался очень большим внизу .Такое ощущение что он для беременных.Или просто нужно быть очень полной в области живота .Качество слабенькое ,ткань тонковатая .",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_177,"Брала ещё в прошлом году из-за френча, но увы не работает совсем, а вензеля и всё остальное отлично переносится.",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_178,"Фигня полная! Не держит стакан с кофе, бутылка выпадает! Не рекомендую 👎🏻👎🏻👎🏻",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_179,"Покупка разочаровала. Почистила четыре картофелины, лезвие выпадало два раза. Как так???",ru,home_appliances,defect,other,Wildberries reviews (Kaggle),False
+real_180,"В учебнике отсутствуют темы которые есть в таком же учебнике этого автора и издания. Не рекомендую к покупке, возврат не принимают.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_181,Поступила вскрытая банка. Срок годности до 11.10.2022г. Сегодня 06.10.2022….,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_182,Кольцо было вложено не то,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_183,"Запах как в церкви. Масло не воняет но этот запах ….. он резкий, напоминает что то старинное, старые бабушкины духи. в общем не нравится. Впитывается быстро очень. Больше похоже на крем а не на масло. Намазать чтоб смягчило?можно, но для массажа,нет, из-за запаха и очень быстрого впитывания.",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_184,Положили совершено другие серьги. Ещё и в порваной коробочке.,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_185,Пришел не тот радиус.,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_186,"Очень расстроена этой покупкой, цвет пришел грязно-желтый, рисунок напечатан ужасно, пошив не такой как на фото.",ru,clothing,wrong_item,other,Wildberries reviews (Kaggle),False
+real_187,"Заказывала 3шт., все протекли, поэтому отказ.",ru,other,defect,refund,Wildberries reviews (Kaggle),False
+real_188,"Жидкий, с волос стекает, своих функций не выполняет, волосы после этого бальзама просто как без бальзама вообще",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_189,"Шампунь мне не подошел, как к волосам, так и по запаху",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_190,"Купила часы 17.08.2021г.вчера стали останавливаться, т. е. муж их заводит они вроде идут, потом смотрит они остановились.. Часы проработали всего лишь МЕСЯЦ И 11ДНЕЙ! Хочу сдать Вам часы обратно, чтобы мне вернули мои деньги..",ru,electronics,defect,refund,Wildberries reviews (Kaggle),False
+real_191,"Мне не понравился. Запах не соответствует тому,что заявлено.Отдаленный запах испорченного масла присутствует.Итог,выбросила.",ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_192,Банка вскрыта. Не хватает 50 грамм меда. Не приятно.....,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_193,Очень разочарована ручками и компанией!!! ВОСЕМЬ РАЗ ‼️Я заказывала их и делала возврат! И каждый раз приходил брак. И вот опять! Брак! Каждый раз ручка приходила открытая и перепакованная в другой пакет. С момента заказа ручка подорожала с 550 р. до 1025 р.‼️ Это ли не издевательство над покупателем??!! Очень очень не рекомендую этого продавца!!!,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_194,В этот раз разочаровал мед.ужасный,ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_195,"Ну и воняет, беее, выбросила, может он так и должен конечно, но неприятный запах очень",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_196,В первом же кусочке попался испорченный орех. Неприятно. Больше не хочется.,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_197,"Обувь не выкупала, тк размер ее подошёл, деньги 3 месяца не возвращают. Пишу сообщения я, менеджер пункта выдачи писал. Бесполезно!!!",ru,shoes,general_complaint,refund,Wildberries reviews (Kaggle),False
+real_198,Не понравилась слишком сладкая,ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_199,"Банка мятая в наборе,попробовать не пришлось",ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_200,"пришла не так кружка, должен был быть человек паук!!! очень расстроена!",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_201,Конкретно на синих очень быстро образовались маленькие дырочки. Не рекомендую!,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_202,"Сказать ужасно - ничего не сказать. Никогда не заказывайте этот тот товар. Во-первых, обман: вес 200грамм, не 400, как заявлено продавцом. Во-вторых, пришел без крышки, вся жидкость вытекла. Было бы минус, поставила бы минус десять. Буду обращаться в Роспотребнадзор",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_203,Пластина не передаёт чётко рисунок,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_204,"Пришли разные галоши, правая отличается от левой",ru,shoes,wrong_item,other,Wildberries reviews (Kaggle),False
+real_205,"Прислали розовые вместо голубых.И насколько вижу,это не в первый раз",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_206,"Содержание комплекта прошлогоднее , упаковка вся мятая и рваная",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_207,Пришёл пустой пакет .,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_208,Порван резиновый компак.запах не понравился,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_209,"вентилятор не соответствует описанию вообще , в реале это 65*65 мм и к тому же 3 pin подключение вместо 4 pin ! Подумайте 10 раз прежде здесь заказать. Поторопился в пункте выдачи, не проверил толком..Кто тут пишет восторженные отзывы? Тот кто продаёт?",ru,home_appliances,wrong_item,other,Wildberries reviews (Kaggle),False
+real_210,"Выглядит стильно, но к сожалению запаха вообще нет, ушла треть флакона, но все бестолку, начитавшись комментариев были большие ожидания, но к сожалению покупка не оправдала их.",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_211,"Верх сильно маломерит, чашки близко-близко, а вот низ как парашют (44р-р на ОБ 98 просто болтается). Ткань тонкая, в разводах каких-то. На лифе не удалены белые вспомогательные нитки. Если нитки убрать и разобраться с разводами, купальник в принципе может заинтересовать девушку с фигурой ""груша"" с очень-очень большими бёдрами и небольшой грудью.",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_212,8 из 10 пакетов протекают,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_213,Совершенно не приятный аромат,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_214,Качество низкое. Клей торчит. Про пыльник промолчу. 3000 рублей красная цена. От Честерфилда осталось одно название.,ru,furniture,defect,other,Wildberries reviews (Kaggle),False
+real_215,"Пришла совсем другая вещь, лобзик что ли.....",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_216,"Заказывала разнотравье светлое. То, что в банке, совершенно этому не соответствует. Зачем обманываете людей?",ru,food,wrong_item,other,Wildberries reviews (Kaggle),False
+real_217,Проработал не более суток. Очень жаль.,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_218,Оказалось уже кем то был открыт,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_219,"После нанесения липкий, но липкость быстро проходит !Очень сильно скатывается, поэтому не поняла !",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_220,"Пакеты тонкие, не плотные. Замок ,пока новый, работает отлично. Но после нескольких открываний перестает быстро закрываться, видимо растягивается. Массу времени тратишь потом на их использование. Интересно, производитель сам пользуется ими? Почему бы не сделать двойной замок, как в пакетах ikea. Ведь удобно и быстро и долговечно! Пусть будут подороже из-за этого, зато народ не будет безжалостно выбрасывать после первого использования и чище природа станет!",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_221,"Качество ужасное, тапки все в клее",ru,shoes,defect,other,Wildberries reviews (Kaggle),False
+real_222,Маслянистая и мутная.эффекта 👎,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_223,"Ну ооооочень низкая посадка. Прям плохо, т.к с подгузниками не поносишь эти колготки. В общем, разочирована полностью.",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_224,Пластина плохая 😒😒😒френч не отпечатывает вообще,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_225,"Отвратительная леска. Косит плохо, рвётся раньше, чем я триммер к земле опускаю. 5 минут мучений и поставила другую, нормальную.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_226,"Качество ужасное. Запаха розы там никогда не было и не будет. От того, что внутри даже флакон деформировался. Не покупайте! Будьте осторожны. Подделка наглая. Обратилась с этим товаром в Территориальный отдел Управления Федеральной службы по надзору в сфере защиты прав потребителей и благополучия человека по городу Москве в ЦАО города Москвы",ru,cosmetics,wrong_item,other,Wildberries reviews (Kaggle),False
+real_227,"Не удалось примерить воротничок, пакет из под него был пуст.",ru,clothing,defect,other,Wildberries reviews (Kaggle),False
+real_228,Вместо R16 отправили R12. Отказ,ru,other,wrong_item,refund,Wildberries reviews (Kaggle),False
+real_229,Товар получила со сломаны крепежом.,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_230,"Глазури на цифре 5 меньше чем на картинке, чисто в центре, ещё и пятерка треснутая пришла.",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_231,"Просто отвратительный запах, невозможно пить, убивает весь аромат. Хоть выбрасывай. Покупала с другим ароматизатором хороший. Однако этот очень плохой, да ещё по текущей цене ужас",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_232,К сожалению фольга под крышкой оказалась наполовину вскрытой. Мед отъеден. Внешне пока не вскроешь это не определить! Выбросил!,ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_233,"Камера накачалась криво. Один бок раздулся, другой узким остался. Российское качество 💪.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_234,Из 25 штук 6 поломаны головы.,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_235,"Жидкий, как сгущенка, только с кислинкой. На мед не похож. Орехи поднимаются вверх, тк жидкий очень. Так себе. Больше никогда не куплю. Еще хотела на гостинец, ладно хоть попробовала",ru,food,wrong_item,other,Wildberries reviews (Kaggle),False
+real_236,"Ужасно мелкие луковицы, 1,5 см в длину и и диаметр 1см - 1,5. В магазине за 1 шт за 30 рублей возьмёшь, хоть и дороже, но крупные. Они хоть 100% цвести будут. Отказалась, только 75 рублей потеряла. Не рекомендую брать. Мелочь, многие без шелухи, тоже не приятно.",ru,other,general_complaint,refund,Wildberries reviews (Kaggle),False
+real_237,Пришла в разбитом состоянии,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_238,"Запах химическмй, не понравилась совсем",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_239,"Пришла рощовая соска. Интересно как можно эти цвета перепутать. У нас мальчик, в заказе голубой цвет. Больше не закажем",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_240,"На первый взгляд хорошие, но после стирки как тряпка.",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_241,Надели раз 10. И все подошва ОТОРВАЛАСЬ!!!,ru,shoes,defect,other,Wildberries reviews (Kaggle),False
+real_242,"Ужасного качества товар, даже распылитель неисправен и вытекает дезодорант, и запах неприятный.",ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_243,"Взяла по отзывам, но разочарованна, состава нет на упаковке, сам шоколад мне не понравился, цена не соответствует вкусу",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_244,мед сахарный или бодяжный. В прочем сама цена говорит о качестве меда.Оформите возврат.,ru,food,general_complaint,refund,Wildberries reviews (Kaggle),False
+real_245,"Или испорченный приехал, или сам по себе такой плохой. Вносится вообще никак, густой, добавила Разбавитель. В бутыльке яркий цвет, а при внесении если видно, даже через 4 прохода. Внутри нет шарика, взболтать, да ещё и такой густой пигмент очень сложно. Заказала пигменты этой марки в других цветах, видимо придётся отменить заказ",ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_246,"Очень низкое качество. Разорвалась перед самым использованием. Согласно инструкции намочила и как описано правильно отжала воду, и она порвалась. Товар разрекламирован, а качество плохое.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_247,"Котики очень ждали поилку,но увы,не работает насос,очень разочарованны,деньги на ветер!!!",ru,home_appliances,defect,other,Wildberries reviews (Kaggle),False
+real_248,Вообще не понравился лак. Красит не равномерно,ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_249,Мед не очень как будто что добавили,ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_250,"Мед твёрдый, как кирпич. Старый. Хрустит как сахар на зубах. Дата упаковки указана 13.09.2021. За месяц хороший мед так не засахарится.",ru,food,general_complaint,other,Wildberries reviews (Kaggle),False
+real_251,"Стаканы слабые. А больше всего расстроило, что продавец написал артикулы крышек от этих стаканов, и они НЕ ПОДОШЛИ !!!",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_252,На однотонной ткани оставляет пятна.,ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_253,"Тоненькая, как тряпочка. Размер 50, подойдёт только на 44-46. Отказ.",ru,clothing,general_complaint,refund,Wildberries reviews (Kaggle),False
+real_254,"Проработала помпа меньше месяца и сдохла. Только как ночник для кота теперь, но он ему нафиг не нужен.",ru,home_appliances,defect,other,Wildberries reviews (Kaggle),False
+real_255,"Триммер пришёл в вскрытой заводской упаковке, видимо его уже возвращали. Представитель в пункте выдачи WB ([АДРЕС]) оформить отказ отказалась, сославшись на то, что товар невозвратный, и посоветовала в случае обнаружения брака оформить заявку на возврат на сайте. Заводской брак обнаружили дома - трещина в креплении кронштейна. Тем не менее по заявке на возврат денег получили отказ. Будьте бдительны! А лучше не покупайте сложную технику в WB!",ru,home_appliances,defect,other,Wildberries reviews (Kaggle),False
+real_256,"Дезодорант ужасный. Да, сохнет быстро, без запаха практически. Но! Со своей функцией не справляется. Запах пота, по-моему, ещё сильней выдаёт. Попробовала первый и последний раз. Каждый решает сам, но я не порекомендую его",ru,cosmetics,general_complaint,other,Wildberries reviews (Kaggle),False
+real_257,"Всегда покупала, - было всё отлично. В этот раз разочаровала, банка вскрытая, масло вытекло, консистенция неоднородная.. Придётся перейти на другую.",ru,food,defect,other,Wildberries reviews (Kaggle),False
+real_258,Лак пришёл разлитый. пришлось выбросить -.-,ru,cosmetics,defect,other,Wildberries reviews (Kaggle),False
+real_259,"Бокалы красивые, но 2 из 4 пришли разбитые. Очень обидно. Брала в подарок.",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_260,"Пришёл совсем другой карандаш, который у вас стоит 120 р, обман полный, больше у вас ничего не закажу",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_261,Почему вводите в заблуждение? В описании написано белье без косточек. На самом деле оно с косточками. Отказ. И с меня за отказ 50 рублей сняли.,ru,clothing,wrong_item,refund,Wildberries reviews (Kaggle),False
+real_262,"Полное разочарование! Не ожидала такого подвоха от Малевич! Несколько лет беру ваши скетчбуки, но именно этот меня разочаровал, впервые надо сказать… Сохнет быстро, какой хлопок в составе??!! Бумага тонкая, просвечивает, в каком месте она двусторонняя??!! Хочется выразить своё негодование в ненормативной лексике!",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_263,"Во-первых, пришла не та кружка, во-вторых она была треснутая",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_264,вода льется мимо поилки. а так симпатичная и простая вещь,ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_265,"Рада, что не написала отзыв не проверив. Он протекает. Визуально не заметно, но ткань матраса остаётся влажная под мокрым наматрасником если провести рукой. Чтобы удостовериться, что мне не кажется, положила т.бумагу как самый тонкий материал и прижала ее руками к матрасу на несколько секунд. На ней остались следы. Ещё и стала облезать мембрана. Выше 40 конечно же не стирала. Да и стирала за время использования раз пять, за месяц. Придётся опять потратить деньги и купить обычную клеенку. Не советую.",ru,furniture,defect,other,Wildberries reviews (Kaggle),False
+real_266,"Совсем не соответствует фото. Несмотря на комментарии, все-таки заказала, думала продавец исправил уже несоответствия. Жаль.... Не советую",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_267,Очень расстроена. Автоклав пришел с браком. Как такое могло попасть в продажу. Нужен был к определенному времени. Не рекомендую продавца . Отвратительное отношение.,ru,home_appliances,defect,other,Wildberries reviews (Kaggle),False
+real_268,"Рюкзак понравился с первого взгляда, относилась к нему очень бережно и аккуратно, но спустя несколько носок на спине рюкзак начал облазить, я очень расстроена (((",ru,other,defect,other,Wildberries reviews (Kaggle),False
+real_269,"Изготовлена из дешёвой ткани, даже мерить не стала.",ru,clothing,general_complaint,other,Wildberries reviews (Kaggle),False
+real_270,"Цвет отличается от фото на сайте, более того он отличается от миниатюры вложеной для подбора обоев( а она именно такая как на фото ). Обои вишнёвого цвета",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_271,"Холсты плохого качества. Плохая грунтовка, т.е. тянет краску. В процессе рисования холсты выгибаются.",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_272,Принт и цвет не соответствуют. Модель укороченная и расклешенная книзу. В итоге: какая-то нелепость.,ru,clothing,wrong_item,other,Wildberries reviews (Kaggle),False
+real_273,Размеру не соответствует. Пришла грязная.,ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_274,"не соответствует заявленной фотографии,грустно",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False
+real_275,"Получила вчера, сегодня тестировала. Нагревается быстро, но греет горячо только минут 30, через час уже чуть тёплая. С холодными руками не справляется, не согревает. Через 1,5 часа холодная",ru,other,general_complaint,other,Wildberries reviews (Kaggle),False
+real_276,"Другой модель, размер и параметры другие, негодую!!!!",ru,other,wrong_item,other,Wildberries reviews (Kaggle),False

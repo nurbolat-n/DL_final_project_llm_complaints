@@ -1,0 +1,14 @@
+# Classical parts (metrics, baselines, audit, tests): run on CPU
+numpy
+pandas
+scikit-learn
+tabulate
+pytest
+
+# LLM parts (src/pipeline.py): need a GPU. Pin exact versions after the first full run.
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+matplotlib

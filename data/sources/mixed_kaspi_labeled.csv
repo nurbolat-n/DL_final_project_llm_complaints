@@ -1,0 +1,35 @@
+id,text,language,product,problem_type,customer_request,source,is_synthetic
+mx0000,Вообще басқа товар берген.,mixed,other,wrong_item,other,Kaspi (hand-collected),False
+mx0001,"Мен кішкентай сары заколка заказ бергенмін, бірақ вместо этого дәу черный екі түрі келген.",mixed,other,wrong_item,other,Kaspi (hand-collected),False
+mx0002,"Слишком маленький заколка келді, а на фото салыстырсан улкен.",mixed,other,wrong_item,other,Kaspi (hand-collected),False
+mx0003,"Качество не очень, некрасивые. Кішкентай екен еще, шағымды толық жинамады, қалың шашты.",mixed,other,general_complaint,other,Kaspi (hand-collected),False
+mx0004,"Кішкентай, екеуінде пружинасы нашар. Жарамсыз в общем. Быстро сломался.",mixed,other,defect,other,Kaspi (hand-collected),False
+mx0005,"Бірінші фотодағыдай емес, ұнамады. И то кисточкасы басқа. Товарды қалай саласыңдар? Клиентке де солай салмайсыңдар ма? Алдап сатпай, мынау вообще екі түрлі кірпіктер ғой.",mixed,cosmetics,wrong_item,other,Kaspi (hand-collected),False
+mx0006,"Клей жоқ вообще ішінден, үшін ақша төлеп алып отырмын, тек ресницыын ғана қолданатын болсам? Ужас какой-то.",mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0007,"Более капец қалың болып келетін еді, мынау тонкий, көзім үйренбеген.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0008,"Майсып жаман болып келді, білмеймін, мүмкін салып жатырған адам жасады ма, дұрыс алынбайды, ыңғайсыз. Клей вообще не держится.",mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0009,"Специально қалыңын заказ бердім, жұп-жұқасын салып жіберген. Возврат керек. Ответьте.",mixed,cosmetics,wrong_item,refund,Kaspi (hand-collected),False
+mx0010,"Капец, клейі су таза. Жаныңдағы ағы кеуіп кеткен ресницы өзі кішкентай еее, сал тартсаң еще жұлынып қалып жатыр.",mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0011,Мүлдем ұнамады. Спирт иісі қатты шығып тұр. Подделка ма.,mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0012,"Төгілген, флаконның түбінде ғана қалған. Спиртом пахнет.",mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0013,Отзывқа қарап алып едім. Тек 1 күн сақ істеді. Настроение жок енд.,mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0014,"Ешкандай эффект жоқ, от слова совсем. Слева оригинал, справа то, что я заказала. Өте өкінішті.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0015,"Мүлдем ұнамады, көңілімнен шықпады. Купила со скидкой почти за 3000тг, как будто просто спирт. Не справляется со своей функцией. Делаю все по инструкции, наношу на чистую и сухую кожу, потом сушу феном, и потом только одеваю одежду, но все равно к сожалению не помогает.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0016,"Блииин, ужас просто. Іші просто спирт и все. Қайран ақшам.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0017,"Антиперспирант ұнамады, су сияқты, спирт құйып қойған, воняет. Сапасы өте нашар.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0018,"Өте нашар келді. Щетка жоқ басында и ойыншық сияқты, бір баланың ойыншығы сияқты бере салған. Подделка что ли.",mixed,cosmetics,defect,other,Kaspi (hand-collected),False
+mx0019,"Кішкентай флакондағыны зядан алғанмын. Мына тинт иісі де, консистенциясы да ужасный. Не оригинал, извините меня.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0020,"Последний раз алған тинттің бір жағымсыз дәмі иісі бар. Бір рет жағып, кейін қолданбадым. Оригинал емес ау. Хотя до этого алдым норм болган.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0021,Ерінді кептіріп жібереді екен. Поздно келді еще.,mixed,cosmetics,late,other,Kaspi (hand-collected),False
+mx0022,"Подделка, мен заказ берген (03) түстен басқа түс салып жіберген. Запах химия чисто. Жду обмен.",mixed,cosmetics,wrong_item,replacement,Kaspi (hand-collected),False
+mx0023,"Бетті қышытады. Отзывка қарап алып едім. Обычный сабыннан түк айырмашылығы жоқ. Жуғаннан кейін тырысып тұрады бетің. Ылғалдану бермейді. Неше рет қолдандым, эффект жоқ.! Вообще 0 элементарный пмс кезіндегі кішкентай прыщи кетпеді.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0024,"Я не заметила результата, отзывтарды өтірік жазған сияқты, сеніп сатып алып едім.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0025,"Жай кір сабын сияқты, ешқандай эффект пилинга байқамадым, сонша мақтап, отзывтарға сеніп қалдып.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0026,Іші толық емес екен. Еще воняет неприятно прям. Деньги верните мнее!,mixed,cosmetics,defect,refund,Kaspi (hand-collected),False
+mx0027,"Ужас, подделка ғой, бетіме раздражение беріп тастады ғой, не мынау..",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0028,"Умывашка беріп едік, тонер салып жіберген. Пусть обменяют.",mixed,cosmetics,wrong_item,replacement,Kaspi (hand-collected),False
+mx0029,"Вообще копирмейді, клей сияқты ужасно, енді алғаныма өкіндим. Әрине, мұндай ақшаға кім оригинал товар сатады дейсің?",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0030,"Пенканың пробкасы ашылған, крышкасында пенка қатып қалған. Жаман әсер алады екенсің. Возврат керек ед...",mixed,cosmetics,defect,refund,Kaspi (hand-collected),False
+mx0031,"Отзывқа қарап алып еді, қызым разочерована, что товар не оригинал. 1100тг емес, 4 мыңға алды.",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0032,Оригинал емес ужас исі жаман но норм пойдет.,mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False
+mx0033,"Ужас қой, вообще сразу мусорға лақтырдым. Жууға келмейді, бетті пудра ма бірдеңе ағып кетті ғой көпірмей. Не советую!",mixed,cosmetics,general_complaint,other,Kaspi (hand-collected),False

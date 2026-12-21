@@ -1,0 +1,13 @@
+id,text,language,product,problem_type,customer_request,source,is_synthetic
+late_001,"Тапсырысты 3 күнде жеткіземіз деген еді, бүгін 9-шы күн болды. Курьер телефонды көтермейді. Ақшамды қайтарыңыздар.",kk,other,late,refund,Kaspi (hand-collected),False
+late_002,"Тоңазытқыш сатып алғанмын, жеткізу күні өтіп кетті, әлі келген жоқ. Сатушыдан ешқандай хабар жоқ. Қашан келетінін білгім келеді.",kk,home_appliances,late,status_info,Kaspi (hand-collected),False
+late_003,"Баламызға арнап киім тапсырыс бердім, мерекеге дейін жетпей қалды. Бір апта кешікті, енді керегі жоқ. Тапсырыстан бас тартамын.",kk,clothing,late,refund,Kaspi (hand-collected),False
+late_004,"Телефон тапсырыс бердім, курьер үш рет келемін деп келмеді. Күні бойы үйде күттім. Осындай сервис болмайды екен.",kk,electronics,late,other,Kaspi (hand-collected),False
+late_005,"Диванды 5 күнде жеткіземіз деп жазған, екі апта өтті. Ешкім хабарласпайды. Кешіккені үшін өтемақы керек.",kk,furniture,late,compensation,Kaspi (hand-collected),False
+late_006,"Крем тапсырыс бергенмін, посылка пунктте 10 күн жатыпты. Неге ешкім хабарламады? Тез жібермесеңіздер, қайтарып беремін.",kk,cosmetics,late,other,Kaspi (hand-collected),False
+late_007,"Заказ бердім, доставка 2 күн деп айтқан, а қазір 8 күн болды. Курьер жауап бермейді. Ақшамды қайтарыңдар.",mixed,other,late,refund,Kaspi (hand-collected),False
+late_008,"Кроссовка алдым, көрсетілген мерзімнен кеш келді. Ертең жолға шығуым керек еді. Опоздали на неделю, сервис жаман.",mixed,shoes,late,other,Kaspi (hand-collected),False
+late_009,"Ноутбукті бір күнде жеткіземіз деді, келгені тек төрт күннен кейін. Никто не предупредил, не звонка, не хабарлама жоқ. Қашан келеді деп сұрасам, өздері де білмейді.",mixed,electronics,late,status_info,Kaspi (hand-collected),False
+late_010,"Тамақ тапсырыс бердім, 1,5 сағат күттім, суып келді. Доставка очень долгая, тәбетім де қалмады. Өтемақы бересіздер ме?",mixed,food,late,compensation,Kaspi (hand-collected),False
+late_011,"Мебельді алғанда 3 күн деп жазған, но привезли через 12 дней. Кешігетіні туралы ешкім ескертпеді. Мен үшін бұл өте ыңғайсыз болды.",mixed,furniture,late,other,Kaspi (hand-collected),False
+late_012,"Посылка где? Трек-нөмір 5 күн бойы өзгермейді. Заказ кеше келуі керек еді, статусын айтыңыздар.",mixed,other,late,status_info,Kaspi (hand-collected),False
