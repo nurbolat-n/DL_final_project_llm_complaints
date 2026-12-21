@@ -1,0 +1,7 @@
+timestamp,stage,setup,rank,seed,split,n,main_acc,valid_json,halluc,acc_product,acc_problem_type,acc_customer_request,acc_language,trainable_params,train_time_s,train_peak_mb,infer_peak_mb,latency_s,status,error
+2026-12-21T02:20:43,select,fewshot,,0,val,200,0.29625,1.0,0.96,0.1,0.385,0.04,0.66,,,,1354.5,1.075,ok,
+2026-12-21T02:25:40,select,lora,8,0,val,200,0.7225,1.0,0.38,0.485,0.635,0.87,0.9,4399104,118.3,6463.8,2310.3,5.002,ok,
+2026-12-21T02:30:45,select,lora,32,0,val,200,0.77125,1.0,0.3,0.55,0.695,0.94,0.9,17596416,120.7,6698.1,2385.8,5.097,ok,
+2026-12-21T02:33:23,select,fewshot,,0,val,200,0.35,1.0,0.945,0.24,0.465,0.055,0.64,,,,3730.3,2.666,ok,
+2026-12-21T02:41:37,select,lora,8,0,val,200,0.72375,1.0,0.455,0.46,0.695,0.84,0.9,9232384,265.1,14444.7,6676.6,6.113,ok,
+2026-12-21T02:41:51,select,lora,32,0,val,200,,,,,,,,,,,,,failed,"OutOfMemoryError: CUDA out of memory. Tried to allocate 498.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 464.81 MiB is free. Including non-PyTorch memory, this process has 14.11 GiB memory in use. Of the allocated memory 13.79 GiB is allocated by PyTorch, and 179.81 MiB is reserved by Py"
